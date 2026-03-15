@@ -8,4 +8,4 @@ void sayHello() {
 int main() {
     sayHello();
     return 0;
-}
+}// std::cout << Здесь будет продолжение программы << std::endl;
